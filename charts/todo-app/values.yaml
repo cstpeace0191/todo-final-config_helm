@@ -10,12 +10,19 @@ environment: ""
 
 image:
   # 태그(:xxx) 없이 이름만. App 저장소 promote job 의 env.IMAGE 와 같아야 한다
-  repository: ghcr.io/cstpeace0191/todo-gemini-agent-workflow
-  # 반드시 커밋 SHA. envs/<env>/values.yaml 에서 덮어쓴다 (비어 있으면 렌더링 실패)
-  tag: ""
+  repository: asia-northeast3-docker.pkg.dev/ssu-agent-vertex-12345/suntaechung-repo/todo-gemini-agent-final
+  # tag 는 기본값을 두지 않는다 — 필수값이다 (values.schema.json 의 required). 반드시 -f envs/<env>/values.yaml 또는 --set image.tag=... 로 지정
   pullPolicy: IfNotPresent
 
-replicaCount: 1               # SQLite 파일 DB → 파드 1개
+studentId: "9113"             # 모든 리소스의 student-id 라벨
+
+replicaCount: 1               # SQLite 파일 DB → 파드 1개. autoscaling.enabled=true 이면 무시(Deployment 에 replicas 필드를 렌더링하지 않음)
+
+autoscaling:                  # true 일 때만 templates/hpa.yaml 렌더링
+  enabled: false
+  minReplicas: 1
+  maxReplicas: 4
+  targetCPUUtilizationPercentage: 50
 
 # Sync 성공 후 이전 단계 앱을 삭제하는 PostSync Hook (비어 있으면 렌더링하지 않음)
 #   envs/stg  : removeEnvs: "dev"
