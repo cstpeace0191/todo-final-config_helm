@@ -4,4 +4,4 @@ environment: dev
 
 image:
   repository: ghcr.io/cstpeace0191/todo-gemini-agent-final
-  tag: "131bd8000ced65617701bd3d91c6b3799365c6d6@sha256:fa026c90d039b78d3867fd8afe482c8e7be33828d2b7025b22ddb8a41506e5a4"
+  tag: "6526b83c654df4211ec7b824e59e49d48cb32292@sha256:6a0e8a07345b6f67e5d00f75c46ec1e304151f0b36733f8ce460623c831abc7b"
