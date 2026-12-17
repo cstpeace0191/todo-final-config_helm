@@ -3,5 +3,5 @@
 environment: dev
 
 image:
-  repository: ghcr.io/cstpeace0191/todo-gemini-agent-final
-  tag: "6526b83c654df4211ec7b824e59e49d48cb32292@sha256:6a0e8a07345b6f67e5d00f75c46ec1e304151f0b36733f8ce460623c831abc7b"
+  repository: asia-northeast3-docker.pkg.dev/ssu-agent-vertex-12345/suntaechung-repo/todo-gemini-agent-final
+  tag: "e1c7341ac063fc806f569c77416de837464e2ca5@sha256:d4715690869b23b824d755a7e1855be0c8f2ba35fe1fc367c46d5a3429a14525"
