@@ -3,7 +3,7 @@ environment: prod
 
 image:
   repository: asia-northeast3-docker.pkg.dev/ssu-agent-vertex-12345/suntaechung-repo/todo-gemini-agent-final
-  tag: "final-9113@sha256:cc7dc442ca8601f9501def00501ea248d59fdb10d4d4942fcfd5a97f26b9bca1"
+  tag: "131bd8000ced65617701bd3d91c6b3799365c6d6@sha256:4504859070c068148238f8f74447fefdac78d051bf52ce0fb4a15bb2637e33fb"
 
 service:
   type: LoadBalancer           # 외부 IP (HTTP 80)
