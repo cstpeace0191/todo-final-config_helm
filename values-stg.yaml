@@ -3,4 +3,4 @@ environment: stg
 
 image:
   repository: asia-northeast3-docker.pkg.dev/ssu-agent-vertex-12345/suntaechung-repo/todo-gemini-agent-final
-  tag: "6526b83c654df4211ec7b824e59e49d48cb32292@sha256:c2d0bc6d854cb29fd0dbb203ca49d1e63ad7452b9a66b4753c3dd2eb8426082d"
+  tag: "e1c7341ac063fc806f569c77416de837464e2ca5@sha256:d4715690869b23b824d755a7e1855be0c8f2ba35fe1fc367c46d5a3429a14525"
