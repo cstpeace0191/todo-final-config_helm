@@ -4,3 +4,6 @@ environment: stg
 image:
   repository: asia-northeast3-docker.pkg.dev/ssu-agent-vertex-12345/suntaechung-repo/todo-gemini-agent-final
   tag: "131bd8000ced65617701bd3d91c6b3799365c6d6@sha256:4504859070c068148238f8f74447fefdac78d051bf52ce0fb4a15bb2637e33fb"
+
+presync:
+  enabled: true            # Q6-4(b): Sync 전에 PreSync Hook Job 실행

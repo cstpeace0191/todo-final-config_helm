@@ -33,6 +33,11 @@ cleanup:
   appPrefix: todo-app-claude-agent-helm      # 삭제할 Application 이름 = <appPrefix>-<env>
   image: alpine/k8s:1.33.13               # kubectl + sh (클러스터 버전 1.33 에 맞춤)
 
+# Sync 전에 실행되는 PreSync Hook Job (학번과 이미지 태그 출력). 기본은 꺼짐, values-<env>.yaml 에서 켠다
+presync:
+  enabled: false
+  image: busybox:1.37
+
 service:
   type: ClusterIP
   port: 80
